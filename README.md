@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/aarushiiii28/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/aarushiiii28/LeetCode/tree/master/0455-assign-cookies) |
 | [0542-01-matrix](https://github.com/aarushiiii28/LeetCode/tree/master/0542-01-matrix) |
+| [0721-accounts-merge](https://github.com/aarushiiii28/LeetCode/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/aarushiiii28/LeetCode/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/aarushiiii28/LeetCode/tree/master/0735-asteroid-collision) |
 | [0860-lemonade-change](https://github.com/aarushiiii28/LeetCode/tree/master/0860-lemonade-change) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/aarushiiii28/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0460-lfu-cache](https://github.com/aarushiiii28/LeetCode/tree/master/0460-lfu-cache) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aarushiiii28/LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0721-accounts-merge](https://github.com/aarushiiii28/LeetCode/tree/master/0721-accounts-merge) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/aarushiiii28/LeetCode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0904-fruit-into-baskets](https://github.com/aarushiiii28/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/aarushiiii28/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
@@ -147,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/aarushiiii28/LeetCode/tree/master/0148-sort-list) |
 | [0435-non-overlapping-intervals](https://github.com/aarushiiii28/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/aarushiiii28/LeetCode/tree/master/0455-assign-cookies) |
+| [0721-accounts-merge](https://github.com/aarushiiii28/LeetCode/tree/master/0721-accounts-merge) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/aarushiiii28/LeetCode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Merge Sort
 |  |
@@ -173,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/aarushiiii28/LeetCode/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0402-remove-k-digits](https://github.com/aarushiiii28/LeetCode/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/aarushiiii28/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
+| [0721-accounts-merge](https://github.com/aarushiiii28/LeetCode/tree/master/0721-accounts-merge) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/aarushiiii28/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Trie
 |  |
@@ -363,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/aarushiiii28/LeetCode/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aarushiiii28/LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/aarushiiii28/LeetCode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0721-accounts-merge](https://github.com/aarushiiii28/LeetCode/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/aarushiiii28/LeetCode/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/aarushiiii28/LeetCode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/aarushiiii28/LeetCode/tree/master/0785-is-graph-bipartite) |
@@ -424,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/aarushiiii28/LeetCode/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aarushiiii28/LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/aarushiiii28/LeetCode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0721-accounts-merge](https://github.com/aarushiiii28/LeetCode/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/aarushiiii28/LeetCode/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/aarushiiii28/LeetCode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/aarushiiii28/LeetCode/tree/master/0785-is-graph-bipartite) |
@@ -487,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/aarushiiii28/LeetCode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/aarushiiii28/LeetCode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/aarushiiii28/LeetCode/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/aarushiiii28/LeetCode/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/aarushiiii28/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/aarushiiii28/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/aarushiiii28/LeetCode/tree/master/1319-number-of-operations-to-make-network-connected) |
